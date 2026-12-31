@@ -12,6 +12,7 @@ class Solution {
             }
         }
         
+        //list.toArray(new String[0]); -> 리스트를 String 배열로 변환 (new String[0]으로 타입 명시)
         String[] answer = list.toArray(new String[0]);
         Arrays.sort(answer);
         return answer;
